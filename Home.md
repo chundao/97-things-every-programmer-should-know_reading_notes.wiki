@@ -2,8 +2,7 @@
 https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-should-know/content/en/
 
 ### 01 谨慎行动
-原文
-https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-should-know/content/en/thing_01/
+
 
 我的理解：
 我们在开发过程中，通过会遇到 最好的完成 还是 尽快完成的 选择。
