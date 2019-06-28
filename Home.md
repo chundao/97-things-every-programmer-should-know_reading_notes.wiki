@@ -12,4 +12,5 @@ https://97-things-every-x-should-know.gitbooks.io/97-things-every-programmer-sho
 * [97 things every programmer should know 读书笔记(21~25)](https://github.com/chundao/97-things-every-programmer-should-know_reading_notes/wiki/97-things-every-programmer-should-know-%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0(21~25))
 * [97 things every programmer should know 读书笔记(26~30)](https://github.com/chundao/97-things-every-programmer-should-know_reading_notes/wiki/97-things-every-programmer-should-know-%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0(26~30))
 * [97 things every programmer should know 读书笔记(31~35)](https://github.com/chundao/97-things-every-programmer-should-know_reading_notes/wiki/97-things-every-programmer-should-know-%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0(31~35))
+* [97 things every programmer should know 读书笔记(36~40)](https://github.com/chundao/97-things-every-programmer-should-know_reading_notes/wiki/97-things-every-programmer-should-know-%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0(36~40))
 
